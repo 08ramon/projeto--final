@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+  --bg-canvas: #f4f3ed;
+  --bg-surface: #fffefa;
+  --bg-ink: #172b25;
+  --text-main: #1d3029;
+  --text-muted: #728078;
+  --border-subtle: #e5e9df;
+  --accent: #d16d4b;
+  --accent-soft: #fff0e9;
+  --teal: #34765d;
+  --teal-soft: #eaf4ed;
+  --amber: #a76a21;
+  --amber-soft: #fff4dc;
+  --radius-lg: 24px;
+  --radius-md: 17px;
+  --radius-sm: 12px;
+  --shadow-card: 0 18px 50px -30px rgba(28, 57, 43, .25), 0 3px 12px rgba(28, 57, 43, .04);
+}
+* { box-sizing: border-box; }
+html { min-width: 320px; }
+body { margin: 0; font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif; background: radial-gradient(ellipse at 10% 10%, rgba(208, 226, 205, .52), transparent 34%), radial-gradient(ellipse at 94% 28%, rgba(250, 219, 198, .4), transparent 27%), var(--bg-canvas); color: var(--text-main); min-height: 100vh; -webkit-font-smoothing: antialiased; }
+::selection { background: #dce9d6; color: var(--bg-ink); }
